@@ -1,51 +1,134 @@
 <div align="center">
 
 <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
-  <img src="assets/hero.svg" width="100%" alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay. M.Sc. Cyber Security, University of Dhaka. 2 IEEE publications. Dhaka, Bangladesh." />
+  <img src="assets/hero-color.svg" width="100%" alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay. M.Sc. Cyber Security, University of Dhaka. 2 IEEE publications. Dhaka, Bangladesh." />
 </a>
 
-<a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/tahsin75/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
-<a href="mailto:tahsinturag10@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://sites.google.com/view/md-tahsin-islam-molla/home"><img src="https://img.shields.io/badge/Profile-000000?style=for-the-badge&logo=google&logoColor=white" alt="Google Site" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=I+turn+ideas+into+shipped+products;Fintech+%C2%B7+Payments+%C2%B7+Digital+wallets;Cybersecurity+researcher+%C2%B7+2+IEEE+papers" alt="I turn ideas into shipped products. Fintech, payments, digital wallets. Cybersecurity researcher with 2 IEEE papers." />
 
-<br /><br />
+<a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/tahsin75/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+<a href="mailto:tahsinturag10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://sites.google.com/view/md-tahsin-islam-molla/home"><img src="https://img.shields.io/badge/Google_Site-10B981?style=for-the-badge&logo=google&logoColor=white" alt="Google Site" /></a>
 
-<img src="assets/impact.svg" width="100%" alt="2+ years in product, analysis and operations. 6 platforms specified. 2,000+ students supported. 2 IEEE papers." />
+</div>
 
-<br /><br />
+<br />
 
-<img src="assets/experience.svg" width="100%" alt="Experience: Product Manager at Priyo and iPay; Business Analyst Engineer at TechnoNext, US-Bangla Group; Software Engineer at SQUARE Health; Client Operations and Business Executive at Ostad; Research Associate at SystemSage Solutions; Campus and University Ambassador." />
+## 👋 About me
 
-<br /><br />
+I'm **Md. Tahsin Islam Molla (Turag)**, a **Product Manager** in Dhaka, Bangladesh. I take products from requirement to release. I shape what to build with business and compliance teams, then work with engineering, design and QA to ship it.
 
-<img src="assets/research.svg" width="100%" alt="Research and publications: Efficient Exercise Monitoring with Reduced Sensor Usage (IEEE 2025); Energy-Efficient Home Automation (IEEE 2024); Detecting APT28 Activities Using an Open-Source SIEM (in progress). Open to fully funded PhD positions." />
+My background spans software engineering, business analysis, operations and security research, so I can weigh user needs, business goals and engineering effort in the same conversation.
 
-<a href="https://ieeexplore.ieee.org/abstract/document/11171701"><img src="https://img.shields.io/badge/IEEE_2025-Read_paper-000000?style=for-the-badge&logo=ieee&logoColor=white&labelColor=000000" alt="Read the IEEE 2025 paper" /></a>
-<a href="https://ieeexplore.ieee.org/document/11021910"><img src="https://img.shields.io/badge/IEEE_2024-Read_paper-000000?style=for-the-badge&logo=ieee&logoColor=white&labelColor=000000" alt="Read the IEEE 2024 paper" /></a>
+> [!TIP]
+> **Now:** building digital payments at **Priyo** (USD accounts, cards and cross-border payments) and **iPay**, a Bangladesh Bank licensed digital wallet.
 
-<br /><br />
+<br />
 
-<img src="assets/education.svg" width="100%" alt="Education: M.Sc. in Computer Science and Engineering (Information and Cyber Security), University of Dhaka, CGPA 3.81. B.Sc. in Computer Science and Engineering, Ahsanullah University of Science and Technology." />
+<img src="assets/stats-color.svg" width="100%" alt="2+ years of experience. 6 platforms specified. 2,000+ students supported. 2 IEEE publications." />
 
-<br /><br />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/competencies.svg" width="100%" alt="Core competencies: product, analysis and design, security research, engineering." />
+## 💼 Experience
 
-<br /><br />
+#### Product Manager · Priyo & iPay &nbsp; <img src="https://img.shields.io/badge/2026-Present-10B981?style=flat-square" alt="2026 to present" />
 
-<img src="assets/projects.svg" width="100%" alt="Selected engineering work: PharmaSight-Map, Wheel on the GO, MedCure." />
+- Work on Priyo's USD accounts, cards and cross-border payments, and on iPay, a Bangladesh Bank licensed digital wallet
+- Turn business, user and compliance needs into requirements, priorities and release plans
+- Run delivery day to day with engineering, design, QA and business teams
 
-<a href="https://github.com/tahsinturag/Map-Leaflet"><img src="https://img.shields.io/badge/PharmaSight--Map-View_code-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="PharmaSight-Map code" /></a>
-<a href="https://github.com/tahsinturag/Wheel-on-the-GO-RentBuddy"><img src="https://img.shields.io/badge/Wheel_on_the_GO-View_code-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Wheel on the GO code" /></a>
-<a href="https://github.com/tahsinturag/MedCure-PharmacyManagementSystem-using-JAVA"><img src="https://img.shields.io/badge/MedCure-View_code-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="MedCure code" /></a>
+#### Business Analyst Engineer · TechnoNext, US-Bangla Group &nbsp; <img src="https://img.shields.io/badge/2025-2026-6366F1?style=flat-square" alt="2025 to 2026" />
 
-<br /><br />
+- Wrote the SRS, RTM and functional documentation for an **ERP and 5 OTA platforms** across B2B and B2C
+- Designed workflows in Figma and Lovable, and tracked delivery in Jira
+
+#### Software Engineer · SQUARE Health &nbsp; <img src="https://img.shields.io/badge/2024-0EA5E9?style=flat-square" alt="2024" />
+
+- Built features for the health-tech platform of SQUARE Group's healthcare division
+
+#### Client Operations & Business Executive · Ostad &nbsp; <img src="https://img.shields.io/badge/2024-2025-F59E0B?style=flat-square" alt="2024 to 2025" />
+
+- Ran learning operations for **2,000+ students** and **30+ instructors**
+- Recruited and onboarded **10+ teaching assistants** end to end
+
+#### Research Associate · SystemSage Solutions &nbsp; <img src="https://img.shields.io/badge/2023-Present-10B981?style=flat-square" alt="2023 to present" />
+
+- AgriTech research projects and digital solutions
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🔬 Research & Publications
+
+| Year | Publication | Link |
+|:--:|:--|:--:|
+| **2025** | **Efficient Exercise Monitoring with Reduced Sensor Usage: A Machine Learning Approach**, IEEE | [Read paper](https://ieeexplore.ieee.org/abstract/document/11171701) |
+| **2024** | **Energy-Efficient Home Automation Through Motion Detection, Ultrasonic Sensing and Voice Control**, IEEE | [Read paper](https://ieeexplore.ieee.org/document/11021910) |
+| **Ongoing** | **Detecting APT28 Activities Using an Open-Source SIEM in an Enterprise Network, Based on MITRE ATT&CK** | In progress |
+
+> [!NOTE]
+> **Open to fully funded PhD positions.** Research interests: cybersecurity, threat detection, SIEM engineering, MITRE ATT&CK, IoT and machine learning.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🎓 Education
+
+| Degree | Institution | Result |
+|:--|:--|:--:|
+| **M.Sc. in Computer Science & Engineering** (Information & Cyber Security) | University of Dhaka | **CGPA 3.81 / 4.00** |
+| **B.Sc. in Computer Science & Engineering** | Ahsanullah University of Science and Technology | |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🧰 Core Competencies
+
+**Product** &nbsp;
+<img src="https://img.shields.io/badge/Requirements-6366F1?style=flat-square" alt="Requirements" />
+<img src="https://img.shields.io/badge/Prioritisation-6366F1?style=flat-square" alt="Prioritisation" />
+<img src="https://img.shields.io/badge/Release_planning-6366F1?style=flat-square" alt="Release planning" />
+<img src="https://img.shields.io/badge/Sprint_planning-6366F1?style=flat-square" alt="Sprint planning" />
+<img src="https://img.shields.io/badge/Stakeholder_alignment-6366F1?style=flat-square" alt="Stakeholder alignment" />
+
+**Analysis & Design** &nbsp;
+<img src="https://img.shields.io/badge/SRS_%26_RTM-0891B2?style=flat-square" alt="SRS and RTM" />
+<img src="https://img.shields.io/badge/Workflow_design-0891B2?style=flat-square" alt="Workflow design" />
+<img src="https://img.shields.io/badge/Figma-0891B2?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Jira-0891B2?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Lovable-0891B2?style=flat-square" alt="Lovable" />
+<img src="https://img.shields.io/badge/Excel-0891B2?style=flat-square" alt="Excel" />
+
+**Security Research** &nbsp;
+<img src="https://img.shields.io/badge/SIEM_engineering-059669?style=flat-square" alt="SIEM engineering" />
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-059669?style=flat-square" alt="MITRE ATT&CK" />
+<img src="https://img.shields.io/badge/Threat_detection-059669?style=flat-square" alt="Threat detection" />
+<img src="https://img.shields.io/badge/Machine_learning-059669?style=flat-square" alt="Machine learning" />
+
+**Engineering** &nbsp;
+<img src="https://img.shields.io/badge/Java-D97706?style=flat-square" alt="Java" />
+<img src="https://img.shields.io/badge/C%23_%2F_ASP.NET-D97706?style=flat-square" alt="C# and ASP.NET" />
+<img src="https://img.shields.io/badge/TypeScript-D97706?style=flat-square" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Angular-D97706?style=flat-square" alt="Angular" />
+<img src="https://img.shields.io/badge/Python-D97706?style=flat-square" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-D97706?style=flat-square" alt="SQL" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🛠️ Selected Projects
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| 🗺️ [**PharmaSight-Map**](https://github.com/tahsinturag/Map-Leaflet) | Find medicines by district on an interactive map, with price tracking | Angular 18 · TypeScript · REST |
+| 🚗 [**Wheel on the GO**](https://github.com/tahsinturag/Wheel-on-the-GO-RentBuddy) | Full-stack vehicle rental platform with live availability and bookings | C# · ASP.NET MVC · MSSQL |
+| 💊 [**MedCure**](https://github.com/tahsinturag/MedCure-PharmacyManagementSystem-using-JAVA) | Pharmacy management: inventory, sales tracking and automated reports | Java · SQL Server |
+
+<br />
+
+<div align="center">
 
 <a href="mailto:tahsinturag10@gmail.com">
-  <img src="assets/contact.svg" width="100%" alt="Let's build something that matters. Email tahsinturag10@gmail.com" />
+  <img src="assets/footer-color.svg" width="100%" alt="Let's build something that matters. Email tahsinturag10@gmail.com" />
 </a>
 
-<sub>Md. Tahsin Islam Molla (Turag) · Product Manager · Dhaka, Bangladesh · <a href="mailto:tahsinturag10@gmail.com">tahsinturag10@gmail.com</a></sub>
+**[tahsinturag10@gmail.com](mailto:tahsinturag10@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/tahsin75/)** · **[Portfolio](https://tahsinturag.github.io/Tahsin_Islam_Molla/)** · **[Google Site](https://sites.google.com/view/md-tahsin-islam-molla/home)**
 
 </div>
