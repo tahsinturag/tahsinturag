@@ -1,105 +1,156 @@
-# Md. Tahsin Islam Molla (Turag)
+<div align="center">
 
-<p align="center">
-  <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
-    <img src="https://tahsinturag.github.io/Tahsin_Islam_Molla/images/md-tahsin-islam-molla.jpg" alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay, Dhaka" width="180" style="border-radius:50%" />
-  </a>
+<img src="assets/banner.svg" width="100%" alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay" />
+
+<a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
+  <img src="assets/md-tahsin-islam-molla.png" width="190" alt="Md. Tahsin Islam Molla (Turag)" />
+</a>
+
+<a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=38B2AC&center=true&vCenter=true&width=620&lines=Product+Manager+at+Priyo+%26+iPay;I+turn+ideas+into+shipped+products;Fintech+%E2%80%A2+Payments+%E2%80%A2+Digital+Wallets;Cybersecurity+researcher+%E2%80%A2+2+IEEE+papers" alt="Product Manager at Priyo and iPay. I turn ideas into shipped products." />
+</a>
+
+<p>
+  <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=38B2AC" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tahsin75/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sites.google.com/view/md-tahsin-islam-molla/home"><img src="https://img.shields.io/badge/Google_Site-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Site" /></a>
+  <a href="mailto:tahsinturag10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/Tahsin75"><img src="https://img.shields.io/badge/LeetCode-1a1a1a?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
-<p align="center"><b>Md. Tahsin Islam Molla (Turag)</b> · Product Manager at Priyo &amp; iPay · Dhaka, Bangladesh</p>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=38B2AC&width=435&lines=Product+Manager;Business+Analyst;Cybersecurity+Researcher;Problem+Solver" alt="Product Manager, Business Analyst, Cybersecurity Researcher" />
 </div>
-
-<p align="center">
-  <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/"><img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/tahsin75"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0077B5" alt="LinkedIn"></a>
-  <a href="https://sites.google.com/view/md-tahsin-islam-molla/home"><img src="https://img.shields.io/badge/-Website-000000?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Website"></a>
-  <a href="https://leetcode.com/Tahsin75"><img src="https://img.shields.io/badge/-LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
-</p>
-
-## 👨‍💻 About Me
-
-I'm **Md. Tahsin Islam Molla (Turag)**, a Product Manager in Dhaka, Bangladesh. I take product ideas from requirement to release, working with business, engineering and design teams to ship them.
-
-- 💼 **Product Manager at Priyo & iPay** (2026 – present): USD accounts, cards, cross-border payments and iPay, a Bangladesh Bank licensed digital wallet
-- 📋 Previously **Business Analyst Engineer at TechnoNext (US-Bangla Group)**: ERP and 5 OTA platforms
-- 🏫 Before that: Ostad Ltd (Client Operations & Business Executive), SQUARE Health (Software Engineer), SystemSage Solutions (Research Associate)
-- 🎓 **M.Sc. in CSE (Information & Cyber Security), University of Dhaka**
-- 🎓 **B.Sc. in CSE, Ahsanullah University of Science and Technology (AUST)**
-- 🔬 Research: APT28 detection with an open-source SIEM (MITRE ATT&CK); 2 IEEE publications
-- 🌐 Full profile: [tahsinturag.github.io/Tahsin_Islam_Molla](https://tahsinturag.github.io/Tahsin_Islam_Molla/)
-
-## 🛠️ Skills
-
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/-C++-000000?style=flat-square&logo=c%2B%2B&logoColor=00599C)
-![C#](https://img.shields.io/badge/-C%23-000000?style=flat-square&logo=c-sharp&logoColor=239120)
-![Java](https://img.shields.io/badge/-Java-000000?style=flat-square&logo=java&logoColor=007396)
-![Python](https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=3776AB)
-![Solidity](https://img.shields.io/badge/-Solidity-000000?style=flat-square&logo=solidity&logoColor=white)
-
-### Frontend Development
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat-square&logo=css3&logoColor=1572B6)
-![React](https://img.shields.io/badge/-React-000000?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/-Angular-000000?style=flat-square&logo=angular&logoColor=DD0031)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000000?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
-
-### Backend Development
-![Node.js](https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=node.js&logoColor=339933)
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-000000?style=flat-square&logo=.net&logoColor=512BD4)
-![PHP](https://img.shields.io/badge/-PHP-000000?style=flat-square&logo=php&logoColor=777BB4)
-
-### Mobile App Development
-![Kotlin](https://img.shields.io/badge/-Kotlin-000000?style=flat-square&logo=kotlin&logoColor=0095D5)
-
-### AI/ML
-![Machine Learning](https://img.shields.io/badge/-Machine_Learning-000000?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![PyTorch](https://img.shields.io/badge/-PyTorch-000000?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-
-### Blockchain
-![Blockchain](https://img.shields.io/badge/-Blockchain-000000?style=flat-square&logo=blockchain-dot-com&logoColor=121D33)
-![Ethereum](https://img.shields.io/badge/-Ethereum-000000?style=flat-square&logo=ethereum&logoColor=3C3C3D)
-
-### Database
-![Microsoft SQL](https://img.shields.io/badge/-Microsoft_SQL-000000?style=flat-square&logo=microsoft-sql-server&logoColor=CC2927)
-![MySQL](https://img.shields.io/badge/-MySQL-000000?style=flat-square&logo=mysql&logoColor=4479A1)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000000?style=flat-square&logo=mongodb&logoColor=47A248)
-
-### DevOps
-![Docker](https://img.shields.io/badge/-Docker-000000?style=flat-square&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-000000?style=flat-square&logo=kubernetes&logoColor=326CE5)
-![Git](https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=F05032)
-
-### IDEs/Editors
-![Visual Studio](https://img.shields.io/badge/-Visual_Studio-000000?style=flat-square&logo=visual-studio&logoColor=5C2D91)
-![VS Code](https://img.shields.io/badge/-VS_Code-000000?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
-![NetBeans](https://img.shields.io/badge/-NetBeans-000000?style=flat-square&logo=apache-netbeans-ide&logoColor=1B6AC6)
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tahsinturag&show_icons=true&locale=en&layout=compact" alt="tahsinturag" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tahsinturag&show_icons=true&locale=en" alt="tahsinturag" />
-</div>
-
-## 📫 Get in Touch
-
-Feel free to reach out about product, research or collaboration:
-
-<p align="center">
-  <a href="mailto:tahsinturag10@gmail.com"><img src="https://img.shields.io/badge/-Email-000000?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email"></a>
-</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tahsinturag&label=Profile%20views&color=38B2AC&style=flat-square" alt="tahsinturag" />
+## 🚀 About me
+
+I'm **Md. Tahsin Islam Molla (Turag)**, a **Product Manager** in Dhaka, Bangladesh. I take product ideas from requirement to release: shaping what to build with business teams, then working with engineering, design and QA to ship it.
+
+My path runs through engineering, research, operations and business analysis, so I can sit in the middle of a product team and speak everyone's language.
+
+> [!TIP]
+> **Now:** building digital payments at **Priyo**: USD accounts, cards and cross-border payments. I also work on **iPay**, a Bangladesh Bank licensed digital wallet.
+
+<div align="center">
+
+| 🗓️ **2+ years** | ✈️ **5 OTA platforms + ERP** | 🎓 **2,000+ students** | 📄 **2 IEEE papers** |
+|:---:|:---:|:---:|:---:|
+| in product, analysis & operations | specified & delivered at TechnoNext | supported at Ostad | in IoT & machine learning |
+
+</div>
+
+## 🧭 The route so far
+
+> From campus ambassador to product manager, each role added one more piece: people, research, operations, engineering, analysis, and now product.
+
+| When | Role | Where |
+|:--|:--|:--|
+| **2026 – now** | 💼 **Product Manager** | **Priyo & iPay**, Dhaka |
+| Sep 2025 – Mar 2026 | 📋 Business Analyst Engineer | TechnoNext (US-Bangla Group) |
+| Oct 2024 – Dec 2024 | 💻 Software Engineer | SQUARE Health Ltd |
+| Jul 2024 – Aug 2025 | 🤝 Client Operations & Business Executive | Ostad Ltd |
+| Oct 2023 – now | 🔬 Research Associate | SystemSage Solutions |
+| 2023 | 🎤 Campus Ambassador & Sub-Executive | Programming Hero, AUST PIC |
+| 2022 | 🏅 University Ambassador | ICT Olympiad Bangladesh |
+
+<details>
+<summary><b>What I do day to day</b></summary>
+<br>
+
+- Turn business, user and compliance needs into clear requirements, priorities and release plans
+- Plan sprints with engineering, design, QA and business teams, unblock delivery and ship features
+- Write SRS, RTM and functional documentation, and design workflows in Figma and Lovable
+- Track delivery in Jira and keep stakeholders, developers and QA aligned through handover
+
+</details>
+
+## 💡 How I work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎯 Clarity before code</h4>
+      Requirements, workflows and acceptance criteria that developers, QA and stakeholders can all act on, so fewer things get rebuilt.
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚖️ One view of everything</h4>
+      Fintech, travel, education and healthcare taught me to weigh user experience, business goals and engineering effort together.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔁 Ownership to the end</h4>
+      From running operations for thousands of students to coordinating sprints, I stay with the work until it reaches people.
+    </td>
+  </tr>
+</table>
+
+## 🎓 Education
+
+| | Degree | Institution |
+|:--:|:--|:--|
+| 🛡️ | **M.Sc. in CSE (Information & Cyber Security)** · CGPA 3.81 / 4.00 | University of Dhaka |
+| 💻 | **B.Sc. in Computer Science & Engineering** | Ahsanullah University of Science and Technology (AUST) |
+
+## 🔬 Research
+
+| Year | Paper | |
+|:--:|:--|:--:|
+| 🟡 Ongoing | **Detecting APT28 Activities Using an Open-Source SIEM in an Enterprise Network, Based on MITRE ATT&CK** | In progress |
+| IEEE 2025 | **Efficient Exercise Monitoring with Reduced Sensor Usage: A Machine Learning Approach** | [Read →](https://ieeexplore.ieee.org/abstract/document/11171701) |
+| IEEE 2024 | **Energy-Efficient Home Automation Through Motion Detection, Ultrasonic and Voice Control** | [Read →](https://ieeexplore.ieee.org/document/11021910) |
+
+> [!NOTE]
+> **Seeking a fully funded PhD.** Interests: cybersecurity, IoT, machine learning, threat detection, SIEM engineering and MITRE ATT&CK.
+
+## 🛠️ Things I've built
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| 🗺️ [**PharmaSight-Map**](https://github.com/tahsinturag/Map-Leaflet) | Find medicines by district on an interactive map, with price tracking and API-driven data | Angular 18 · TypeScript · Bootstrap · REST |
+| 🚗 [**Wheel on the GO (RentBuddy)**](https://github.com/tahsinturag/Wheel-on-the-GO-RentBuddy) | Full-stack vehicle rental platform with live availability, bookings and sign-in | JavaScript · C# · ASP.NET MVC · MSSQL |
+| 💊 [**MedCure**](https://github.com/tahsinturag/MedCure-PharmacyManagementSystem-using-JAVA) | Pharmacy management: inventory, sales tracking and automated reports | Java · Microsoft SQL Server |
+
+## 🧰 Toolbox
+
+**Product & analysis**
+
+<p>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Lovable-FF4F8B?style=flat-square&logoColor=white" alt="Lovable" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/SRS_%26_RTM-2c5364?style=flat-square" alt="SRS and RTM" />
+  <img src="https://img.shields.io/badge/Sprint_Planning-2c5364?style=flat-square" alt="Sprint planning" />
 </p>
+
+**Security research**
+
+<p>
+  <img src="https://img.shields.io/badge/SIEM-1f2937?style=flat-square&logo=elastic&logoColor=00BFB3" alt="SIEM" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B91C1C?style=flat-square" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/Threat_Detection-1f2937?style=flat-square" alt="Threat detection" />
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="Machine learning" />
+</p>
+
+**Engineering**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,cs,angular,react,nodejs,dotnet,php,kotlin,html,css,tailwind,mysql,mongodb,docker,kubernetes,git,github,figma,tensorflow,pytorch,solidity,vscode&perline=13" alt="JavaScript, TypeScript, Python, Java, C++, C#, Angular, React, Node.js, .NET, PHP, Kotlin, HTML, CSS, Tailwind, MySQL, MongoDB, Docker, Kubernetes, Git, GitHub, Figma, TensorFlow, PyTorch, Solidity, VS Code" />
+</p>
+
+## 📈 GitHub streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tahsinturag&theme=tokyonight&hide_border=true&background=0f2027&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC" alt="GitHub streak for tahsinturag" />
+</div>
+
+## 📫 Let's connect
+
+<div align="center">
+
+Working on payments, product or security research? I'm always happy to talk.
+
+**[tahsinturag10@gmail.com](mailto:tahsinturag10@gmail.com)** · **[Portfolio](https://tahsinturag.github.io/Tahsin_Islam_Molla/)** · **[LinkedIn](https://www.linkedin.com/in/tahsin75/)** · **[Google Site](https://sites.google.com/view/md-tahsin-islam-molla/home)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2c5364,50:203a43,100:0f2027" width="100%" alt="" />
+
+</div>
