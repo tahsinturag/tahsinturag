@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay, Dhaka, Bangladesh">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38B2AC"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+  <circle cx="1060" cy="40" r="140" fill="#38B2AC" opacity="0.10"><animate attributeName="r" values="130;150;130" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="250" r="120" fill="#2563EB" opacity="0.10"><animate attributeName="r" values="110;135;110" dur="10s" repeatCount="indefinite"/></circle>
+  <path d="M0 215 C 200 185, 400 245, 600 215 S 1000 185, 1200 215 V260 H0Z" fill="#38B2AC" opacity="0.18">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 215 C 200 185, 400 245, 600 215 S 1000 185, 1200 215 V260 H0Z;M0 210 C 200 240, 400 180, 600 210 S 1000 240, 1200 210 V260 H0Z;M0 215 C 200 185, 400 245, 600 215 S 1000 185, 1200 215 V260 H0Z"/>
+  </path>
+  <path d="M0 232 C 250 212, 450 252, 700 232 S 1050 212, 1200 232 V260 H0Z" fill="#2563EB" opacity="0.22"/>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="92" fill="#38B2AC" font-size="16" font-weight="600" letter-spacing="6">HELLO, I'M</text>
+    <text x="600" y="142" fill="#ffffff" font-size="48" font-weight="800">Md. Tahsin Islam Molla <tspan fill="#7dd3c8" font-weight="600">(Turag)</tspan></text>
+    <rect x="520" y="160" width="160" height="4" rx="2" fill="url(#accent)"/>
+    <text x="600" y="196" fill="#cbd5e1" font-size="20" font-weight="500">Product Manager · Priyo &amp; iPay · Dhaka, Bangladesh</text>
+  </g>
+</svg>
