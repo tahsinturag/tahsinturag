@@ -1,23 +1,35 @@
-# Md. Tahsin Islam Molla
+# Md. Tahsin Islam Molla (Turag)
+
+<p align="center">
+  <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
+    <img src="https://tahsinturag.github.io/Tahsin_Islam_Molla/images/md-tahsin-islam-molla.jpg" alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay, Dhaka" width="180" style="border-radius:50%" />
+  </a>
+</p>
+
+<p align="center"><b>Md. Tahsin Islam Molla (Turag)</b> · Product Manager at Priyo &amp; iPay · Dhaka, Bangladesh</p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=38B2AC&width=435&lines=Software+Engineer;Business+Analyst;Problem+Solver;Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=38B2AC&width=435&lines=Product+Manager;Business+Analyst;Cybersecurity+Researcher;Problem+Solver" alt="Product Manager, Business Analyst, Cybersecurity Researcher" />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tahsin75"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0077B5" alt="LinkedIn"></a>
-  <a href="https://github.com/tahsinturag"><img src="https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://leetcode.com/Tahsin75"><img src="https://img.shields.io/badge/-LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
   <a href="https://tahsinturag.github.io/Tahsin_Islam_Molla/"><img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/tahsin75"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0077B5" alt="LinkedIn"></a>
+  <a href="https://sites.google.com/view/md-tahsin-islam-molla/home"><img src="https://img.shields.io/badge/-Website-000000?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Website"></a>
+  <a href="https://leetcode.com/Tahsin75"><img src="https://img.shields.io/badge/-LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
 </p>
 
 ## 👨‍💻 About Me
 
-- 🏆 Passionate about creating innovative web and mobile solutions
-- 💡 Constantly exploring new technologies in AI, blockchain, and cloud computing
-- 🔭 Open to collaborating on open-source projects and exciting tech ventures
-- 🌱 Currently learning advanced DevOps practices and microservices architecture
-- 🎓 B.Sc. in Computer Science and Engineering from Ahsanullah University of Science and Technology
+I'm **Md. Tahsin Islam Molla (Turag)**, a Product Manager in Dhaka, Bangladesh. I take product ideas from requirement to release, working with business, engineering and design teams to ship them.
+
+- 💼 **Product Manager at Priyo & iPay** (2026 – present): USD accounts, cards, cross-border payments and iPay, a Bangladesh Bank licensed digital wallet
+- 📋 Previously **Business Analyst Engineer at TechnoNext (US-Bangla Group)**: ERP and 5 OTA platforms
+- 🏫 Before that: Ostad Ltd (Client Operations & Business Executive), SQUARE Health (Software Engineer), SystemSage Solutions (Research Associate)
+- 🎓 **M.Sc. in CSE (Information & Cyber Security), University of Dhaka**
+- 🎓 **B.Sc. in CSE, Ahsanullah University of Science and Technology (AUST)**
+- 🔬 Research: APT28 detection with an open-source SIEM (MITRE ATT&CK); 2 IEEE publications
+- 🌐 Full profile: [tahsinturag.github.io/Tahsin_Islam_Molla](https://tahsinturag.github.io/Tahsin_Islam_Molla/)
 
 ## 🛠️ Skills
 
@@ -80,7 +92,7 @@
 
 ## 📫 Get in Touch
 
-Feel free to reach out if you're looking for a developer, have a question, or just want to connect:
+Feel free to reach out about product, research or collaboration:
 
 <p align="center">
   <a href="mailto:tahsinturag10@gmail.com"><img src="https://img.shields.io/badge/-Email-000000?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email"></a>
