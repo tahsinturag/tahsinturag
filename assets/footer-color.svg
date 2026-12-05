@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Let's build something that matters."><style>
+text { font-family: Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.fu { opacity: 0; animation: fu .9s cubic-bezier(.2,.7,.2,1) forwards; }
+.spin { animation: spin 18s linear infinite; }
+.float1 { animation: f1 14s ease-in-out infinite; }
+.float2 { animation: f2 18s ease-in-out infinite; }
+.float3 { animation: f3 16s ease-in-out infinite; }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+@keyframes fu { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes f1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(60px,30px); } }
+@keyframes f2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-70px,-20px); } }
+@keyframes f3 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(40px,-40px); } }
+@keyframes pulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fu { animation: none; opacity: 1; } .spin, .float1, .float2, .float3, .pulse { animation: none; } }
+</style><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset=".55" stop-color="#1E1B4B"/><stop offset="1" stop-color="#0C4A6E"/></linearGradient>
+<linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="#818CF8"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset=".5" stop-color="#06B6D4"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".07"/></pattern>
+</defs><clipPath id="card"><rect width="1200" height="150" rx="24"/></clipPath><g clip-path="url(#card)"><rect width="1200" height="150" fill="url(#bg)"/><g filter="url(#blur)"><circle class="float1" cx="936.0" cy="22.5" r="63.0" fill="#6366F1" opacity=".55"/><circle class="float2" cx="1140.0" cy="135.0" r="57.0" fill="#06B6D4" opacity=".45"/><circle class="float3" cx="144.0" cy="150.0" r="52.5" fill="#10B981" opacity=".30"/></g><rect width="1200" height="150" fill="url(#dots)"/></g><g class="fu" style="animation-delay:0.20s"><text x="600" y="72" text-anchor="middle" fill="#ffffff" font-size="34" font-weight="800">Let's build something that matters.</text><text x="600" y="112" text-anchor="middle" fill="url(#brand)" font-size="20" font-weight="600">Product  ·  Payments  ·  Security research</text></g></svg>
